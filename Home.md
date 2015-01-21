@@ -9,8 +9,23 @@ jQuery validator plugin fungerar som ett enkelt verktyg att sätta regler och ti
 För att få formuläret att bli bakåtkompatibelt kommer vi att testa att använda så kallade polyfills som nämns ovan, ett mycket populärt sådant är Webshim. Webshim ska fungera utmärkt tillsammans med både HTML5 och jQuery. 
 
 ### Log 
-vad som är gjort och tankar som varit kring detta. 
-Vad som hittills är gjort i projektet är HTML5 med attribut samt validering med hjälp av jQuery validator plugin. 
+
+Vecka 51
+* Skapa ett formulär i HTML5, lagt till attribut.
+* La till Bootstrap på HTML för att få en bra design på formuläret.
+* Studerade 
+
+Vecka 2
+* 
+
+Vecka 3
+* 
+
+Vecka 4
+* 
+
+Tankar:
+ 
 
 
 
