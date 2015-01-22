@@ -4,7 +4,7 @@
 Syftet med projektet är att göra ett bra formulär med validering som görs med hjälp av egna meddelanden som ska kunna ha bakåtkompabilitet, språkändringar och mobilanpassning. 
 
 ### Kravspec 
-* I formuläret kommer HTML5 att användas. Ett problem som uppstår med HTML5 är att många av attributen inte är bakåtkompatibla. Det finns dock flera sätt att lösa detta på, bland annat polyfills, eller att skriva egen bakåtkompabilitet i Javascript eller jQuery. Det går också att använda plugins för jQuery.
+* I formuläret kommer HTML5 att användas. Ett problem som uppstår med HTML5 är att många av attributen inte är bakåtkompatibla. Det finns dock flera sätt att lösa detta på, polyfills, skriva eget, plugins.
 * Valideringen till formuläret ska skrivas både på klientsidan och på serversidan, för att göra det säkrare, här bör man använda regular expressions som talar om för användaren på klientisidan vilka tecken som kan skrivas i meddelanderutan. På serversidan används liknande sätt för att säkerställa att inget skadligt kan skrivas i meddelanderutan. Med hjälp av attribut, min och max, som skrivs på klientsidan med jQuery eller i HTML5 kan vi se till att användaren inte skriver för långa meddelanden. 
 * Formuläret ska också kunna använda olika språk. Detta ska göras på serversidan för att slippa onödigt jobb om man i framtiden vill ändra i valideringen.
 * Formuläret ska också ha responsiv design för att kunna anpassas efter skärmstorlek. Ett exempel på detta är mobile first, som görs med hjälp av HTML och här är HTML5 ett mycket bra alternativ. Man bör också tänka på media queries, css och dylikt. 
