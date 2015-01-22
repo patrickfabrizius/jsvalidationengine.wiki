@@ -19,8 +19,10 @@ Ett problem med valideringen och HTML-attributen är att de inte är bakåtkompa
 * Mer kommer...
 
 ### Tankar kring projektet
-Tankar hittills:
-
+Tankar som dykt upp under tidens gång är hur mycket som krävs för att få allt att fungera korrekt tillsammans. Det är mycket jobb bara för att komma fram till vad som är bäst att använda för varje del. 
+Frågor som dykt upp är bland annat vilka attribut som fungerar och vilka gör det inte i alla webbläsare, hur ska man lösa detta problemet? Vilket sätt är det bästa sättet att skriva validering på för att sedan kunna få bra språkmöjligheter? Här fann jag en bra lösning med jQuery Validator plugin som bör fungera enligt flera källor online, och som också är mycket enkel att förstå, ändra i, lägga till o.s.v. 
+Jag tittade också mycket på vilka attribut som kan användas och hur HTML5 används på bästa sätt. Regular expressions är ett sätt som jag tidigare inte arbetat så mycket med och som är ett mycket praktiskt sätt att tala om för användaren vilka regler som gäller i meddelanderutan, vilka tecken som kan och inte kan användas. Något liknande bör ju självklart användas på serversidan i efterhand. Där är whitelists och blacklists något som är av vikt för säkerhetsskäl, för att undgå skadlig data. Detta är dock något som man får lösa senare.
+Vad som kan tänkas på är om Webshim är ett bra sätt att få bakåtkompabilitet, om inte är antagligen det bästa sättet att lösa det manuellt med Javascript eller dylikt. 
 
 
 
