@@ -4,28 +4,21 @@
 Syftet med projektet är att göra ett bra formulär med validering som görs med hjälp av egna meddelanden som ska kunna ha bakåtkompabilitet, språkändringar och mobilanpassning. 
 
 ### Kravspec 
-För detta formuläret används HTML5 och tillhörande attribut. Problemet med HTML5 och dess type attribut är att det inte är bakåtkompatibelt, att använda bland annat email och date fungerar inte i alla webbläsare, och detsamma gäller attribut som color, url, pattern m.m. Detta problemet kan lösas med hjälp av exempelvis så kallade polyfills som används för att "täppa igen" sådana hål. Man kan också helt enkelt låta bli att använda types och istället lösa det med hjälp av kod i Javascript eller jQuery. Vad gäller type attribut som email löses det enkelt med regular expressions där man istället talar om vad som får skrivas in i meddelanderutan. Detta är ett effektivt sätt och kan användas både med hjälp av jQuery och i HTML5. I detta fall med jQuery validator plugin, som valts för att skriva validering. 
-jQuery validator plugin fungerar som ett enkelt verktyg att sätta regler och tillhörande meddelanden för varje meddelanderuta där användaren kan skriva in data. Detta plugin fungerar utmärkt till att skriva egna meddelanden och använda HTML5 attribut. Exempel som används är regular expressions, som dock måste skrivas med hjälp av egen metod som sedan appliceras till reglerna. Required är en regel som kan sättas till true om man vill att det ska vara ett krav att fylla i meddelanderutan. Minlength och maxlength används till bokstäver, min och max används till siffror, och slutligen även en slags type metod som används till date och email och som sätts till true. Detta för att tala om att om värdet är giltigt eller inte, och om det är det så returneras true.
-För att få formuläret att bli bakåtkompatibelt kommer vi att testa att använda så kallade polyfills som nämns ovan, ett mycket populärt sådant är Webshim. Webshim ska fungera utmärkt tillsammans med både HTML5 och jQuery. 
+* I formuläret kommer HTML5 att användas. Ett problem som uppstår med HTML5 är att många av attributen inte är bakåtkompatibla. Det finns dock flera sätt att lösa detta på, bland annat polyfills, eller att skriva egen bakåtkompabilitet i Javascript eller jQuery. Det går också att använda plugins för jQuery.
+* Valideringen till formuläret ska skrivas både på klientsidan och på serversidan, för att göra det säkrare, här bör man använda regular expressions som talar om för användaren på klientisidan vilka tecken som kan skrivas i meddelanderutan. På serversidan används liknande sätt för att säkerställa att inget skadligt kan skrivas i meddelanderutan. Med hjälp av attribut, min och max, som skrivs på klientsidan med jQuery eller i HTML5 kan vi se till att användaren inte skriver för långa meddelanden. 
+* Formuläret ska också kunna använda olika språk. Detta ska göras på serversidan för att slippa onödigt jobb om man i framtiden vill ändra i valideringen.
+* Formuläret ska också ha responsiv design för att kunna anpassas efter skärmstorlek. Ett exempel på detta är mobile first, som görs med hjälp av HTML och här är HTML5 ett mycket bra alternativ. Man bör också tänka på media queries, css och dylikt. 
 
 ### Log 
+* Skapat ett formulär i HTML5, lagt till passande attribut för formuläret där det för tillfället finns meddelanderutor till användarnamn, fullständigt namn, lösenord, email, år, datum, veckor och tid. Detta för att testa bakåtkompabilitet med exempelvis datum, email och andra attribut som används i HTML5 som inte fungerar korrekt i alla webbläsare.
+* Använder Bootstrap på HTML5 för att få en bra design på formuläret och som inkluderar responsiv design med hjälp av den css som ingår.
+* Valideringen skapas med hjälp av jQuery validator plugin för att enkelt kunna skapa meddelanden. Det fungerar utmärkt tillsammans med Javascript, HTML5 och mycket annat och innehåller även plugin för språk och bakåtkompabilitet, dessa ska dock inte användas på grund av andra önskemål som exempelvis att språket inte bör vara på klientsidan. 
+Pluginet är enkelt att använda och med hjälp av det skriver man egna regler för varje attribut och tillsätter sedan ett error-meddelande. Valet här blev att lägga in de flesta attribut i jQuery och strunta i att ha dem i HTML för att få allt samlat på ett ställe. Regular expressions är ett exempel, och är till för att kontrollera att användaren inte skriver in felaktig data. Detta måste dock skrivas i en egen metod som sedan tillämpas till reglerna. Required är en annan regel som talar om att det är ett krav att fylla i meddelanderutan. Vi har också valt att använda min och max, som endast används till siffror, för att se till att användaren inte skriver för höga eller för låga tal. Minlength och maxlength påminnner om min och max men används istället till bokstäver och har samma syfte. Till sist sattes så kallade types, som används för att tala om att denna meddelanderuta är till för email eller datum. Denna type kan sättas till true vilket betyder att om användaren inte fyller i korrekt enligt type så är det inte giltigt.
+Ett problem med valideringen och HTML-attributen är att de inte är bakåtkompatibla. Bland annat så är inte attributet type det, inte heller attribut som color, url m.m. detta kan dock lösas på flera olika sätt.
+* Webshim är ett så kallat polyfill som används tillsammans med HTML5 och jQuery för bakåtkompabilitet. Detta kommer att testas på formuläret för att "fylla igen" hål, attribut som inte fungerar i äldre webbläsare. Webshim ska enligt källor, bland annat dem själva, inte tynga ner applikationer vilket kan ses som en fördel. 
 
-Vecka 51
-* Skapa ett formulär i HTML5, lagt till attribut.
-* La till Bootstrap på HTML för att få en bra design på formuläret.
-* Studerade 
+### Tankar kring projektet
 
-Vecka 2
-* 
-
-Vecka 3
-* 
-
-Vecka 4
-* 
-
-Tankar:
- 
 
 
 
